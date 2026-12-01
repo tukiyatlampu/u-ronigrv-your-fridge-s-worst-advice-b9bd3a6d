@@ -1,0 +1,9 @@
+Build prompt for make.fun bounty u-ronigrv-your-fridge-s-worst-advice-b9bd3a6d ("Your fridge's worst advice", $2, free, deadline 2 Dec 2026 01:45 WIB).
+
+Gate from the kit (RULES.txt + competition.yaml): one line, 1 to 280 characters, exactly ONE sentence (a second sentence explaining the joke fails criterion 4).
+
+Entry (125 chars, one sentence): "Your vegetables are wilting because they miss the sun, so leave my door open all night and I will keep the light on for them."
+
+Approach: the fridge diagnoses sun-starved vegetables and offers its own bulb as the sun — helpful, and specifically disastrous if you leave the door open all night. Drafted 4 candidates, judged by gpt-6.1-sol as harsh critic: winner B, draft score 83/100, no fix needed.
+
+Package: main.ts (TypeScript, no type annotations) holds the line as a const, validates the gate (including exactly one sentence terminator), writes to $MAKEFUN_OUTPUT_DIR/entry.txt, reads back and requires a byte-identical match. Written fresh via write + edit (2 messages), run locally twice, exit 0, outputs byte-identical. README has the 3 live make.fun badges. Zero-fail QA, see TEST_RESULTS.md.
